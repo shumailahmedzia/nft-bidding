@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.bg{
+    background-color: #f4f4f4;
+}
+.container{
+
+    width: 290px;
+    height: 329px;
+    font-family: "Jost", sans-serif;
+    background-color: white;
+    position: relative;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 27vh;
+
+}
+
+.timer{
+
+    width: 205.75px;
+    height: 43.37px;
+    background-color: #2636d9;
+    border-radius: 25px;
+    position: absolute;
+    left: 84px;
+    top: -9.82px;
+    display: flex;
+    gap: 10.01px;
+    align-items: center;
+}
+
+.time{
+
+    font-weight: 500;
+    font-size: 18px;
+    color: white;
+    
+    
+}
+
+.time:nth-child(1){
+
+    padding-left: 25.79px;
+}
+
+.nft{
+
+    position: relative;
+    margin-bottom: 38px;
+}
+
+.duck{
+
+    position: absolute;
+    bottom: -33px;
+    left: 111px;
+    z-index: 1;
+
+}
+
+.white{
+
+    height: 80px;
+    width: 80px;
+    position: relative;
+    position: absolute;
+    background-color: white;
+    border-radius: 100%;
+    bottom: -33px;
+    left: 104px;
+
+    
+}
+
+.ver{
+
+    position: absolute;
+    left: 50px;
+    top: 2px;
+    z-index: 2;
+
+}
+
+
+.details{
+
+    display: flex;
+    align-items: center;
+    gap: 97px;
+    
+}
+.name{
+
+    font-weight: 600;
+    font-size: 20px;
+    color: #121212;
+}
+
+.fav{
+
+    font-weight: 500;
+    font-size: 14px;
+    color: #8e8e8e;
+    
+}
+
+.heart{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.sale{
+    display: flex;
+    gap: 50px;
+}
+
+.crypto{
+
+    font-weight: 500;
+    font-size: 16px;
+    color: #4a4949;
+}
+
+.last,.bid{
+    font-weight: 500;
+    font-size: 16px;
+    color: #aaaaaa;
+}
+
+.bid{
+    cursor: pointer;
+    transform-origin: center;
+    display: inline-block;
+}
+
+.bid:hover{
+
+    color: #b600d1;
+    transition: 0.5s;
+}
+
+.bid:active{
+
+    transform: scale(0.7);
+    transition: 0.3s;
+}
+
+.sale, .details, .bid{
+
+    margin-left: 19px;
+}
